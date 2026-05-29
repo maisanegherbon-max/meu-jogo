@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tela Inicial - Minha Aventura</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(135deg, #1e1e2f, #0f0c1b);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #ffffff;
+            text-align: center;
+        }
+        .container-capa {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 40px 60px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+            color: #00ffcc;
+            text-shadow: 0 0 10px rgba(0, 255, 204, 0.5);
+        }
+        p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            color: #cccccc;
+        }
+        .btn-iniciar {
+            background-color: #00ffcc;
+            color: #0f0c1b;
+            border: none;
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 255, 204, 0.4);
+        }
+        .btn-iniciar:hover {
+            background-color: #ffffff;
+            box-shadow: 0 4px 25px rgba(255, 255, 255, 0.6);
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container-capa">
+        <h1>A Odisséia Estelar</h1> 
+        <p>Prepare-se para tomar decisões que mudarão o rumo do universo.</p>
+        <button class="btn-iniciar" onclick="iniciarJogo()">INICIAR AVENTURA</button>
+    </div>
+    <script>
+        function iniciarJogo() {
+            alert("A aventura começou!");
+        }
+    </script>
+</body>
+</html>
